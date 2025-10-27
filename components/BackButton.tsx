@@ -15,25 +15,28 @@ const BackButton: React.FC<BackButtonProps> = ({ onPress }) => {
 
 const styles = StyleSheet.create({
   backButton: {
-    backgroundColor: "#6b7280",
-    paddingVertical: 15,
-    paddingHorizontal: 30,
-    borderRadius: 15,
-    marginTop: 20,
+    backgroundColor: "rgba(107, 114, 128, 0.1)",
+    paddingVertical: 16,
+    paddingHorizontal: 35,
+    borderRadius: 20,
+    marginTop: 25,
     alignSelf: "center",
-    shadowColor: "#000",
+    borderWidth: 1,
+    borderColor: "rgba(107, 114, 128, 0.2)",
+    shadowColor: "#6b7280",
     shadowOffset: {
       width: 0,
-      height: 4,
+      height: 6,
     },
     shadowOpacity: 0.2,
-    shadowRadius: 6,
-    elevation: 4,
+    shadowRadius: 12,
+    elevation: 6,
   },
   backButtonText: {
-    color: "#ffffff",
+    color: "#6b7280",
     fontSize: 18,
-    fontWeight: "600",
+    fontWeight: "700",
+    letterSpacing: 0.5,
   },
 });
 

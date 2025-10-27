@@ -1,5 +1,5 @@
-import React from 'react';
-import { StyleSheet, Text, View, TouchableOpacity } from 'react-native';
+import React from "react";
+import { StyleSheet, Text, View, TouchableOpacity } from "react-native";
 
 interface StartScreenProps {
   onStartGame: () => void;
@@ -24,51 +24,58 @@ const StartScreen: React.FC<StartScreenProps> = ({ onStartGame }) => {
 const styles = StyleSheet.create({
   startScreen: {
     flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
+    justifyContent: "center",
+    alignItems: "center",
     paddingHorizontal: 30,
-    backgroundColor: '#667eea',
+    backgroundColor: "#0f0f23",
   },
   titleContainer: {
-    alignItems: 'center',
-    marginBottom: 50,
+    alignItems: "center",
+    marginBottom: 60,
+    paddingHorizontal: 20,
   },
   gameTitle: {
-    fontSize: 48,
-    fontWeight: 'bold',
-    color: '#ffffff',
-    textAlign: 'center',
-    marginBottom: 15,
-    textShadowColor: 'rgba(0, 0, 0, 0.3)',
-    textShadowOffset: { width: 2, height: 2 },
-    textShadowRadius: 4,
+    fontSize: 52,
+    fontWeight: "800",
+    color: "#ffffff",
+    textAlign: "center",
+    marginBottom: 20,
+    textShadowColor: "rgba(0, 0, 0, 0.5)",
+    textShadowOffset: { width: 0, height: 4 },
+    textShadowRadius: 8,
+    letterSpacing: 1,
   },
   gameSubtitle: {
-    fontSize: 20,
-    color: '#f0f0f0',
-    textAlign: 'center',
-    fontWeight: '300',
+    fontSize: 18,
+    color: "#a0a0a0",
+    textAlign: "center",
+    fontWeight: "400",
     opacity: 0.9,
+    lineHeight: 24,
+    letterSpacing: 0.5,
   },
   startButton: {
-    backgroundColor: '#4facfe',
+    backgroundColor: "rgba(255, 255, 255, 0.1)",
     paddingVertical: 20,
-    paddingHorizontal: 40,
-    borderRadius: 25,
-    shadowColor: '#000',
+    paddingHorizontal: 50,
+    borderRadius: 30,
+    borderWidth: 1,
+    borderColor: "rgba(255, 255, 255, 0.2)",
+    shadowColor: "#000",
     shadowOffset: {
       width: 0,
-      height: 8,
+      height: 12,
     },
-    shadowOpacity: 0.3,
-    shadowRadius: 12,
-    elevation: 8,
+    shadowOpacity: 0.4,
+    shadowRadius: 20,
+    elevation: 12,
   },
   startButtonText: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    color: '#ffffff',
-    textAlign: 'center',
+    fontSize: 22,
+    fontWeight: "700",
+    color: "#ffffff",
+    textAlign: "center",
+    letterSpacing: 1,
   },
 });
 
